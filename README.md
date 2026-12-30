@@ -14,3 +14,5 @@ An Excel PivotTable analysis of the Olist E-Commerce dataset evaluating seller p
 
 ## Pivot Tables Preview
 ![Pivot Tables Preview](Screenshot%202026-12-30%20122422.png)
+## Dashboard Preview
+<img width="1532" height="527" alt="image" src="https://github.com/user-attachments/assets/691c281c-1f38-4fae-83b1-ab9f3bcfaebb" />
